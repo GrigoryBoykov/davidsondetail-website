@@ -1,0 +1,65 @@
+@use 'sass:math';
+@use 'sass:map';
+@use 'variables' as *;
+
+@mixin below($width) {
+  @media (max-width: $width) {
+    @content;
+  }
+}
+
+@mixin below-tablet {
+  @include below($bp-tablet) {
+    @content;
+  }
+}
+
+@mixin below-mobile {
+  @include below($bp-mobile) {
+    @content;
+  }
+}
+
+@mixin below-phone {
+  @include below($bp-phone) {
+    @content;
+  }
+}
+
+@function to-rem($px, $base: 16px) {
+  @return math.div($px, $base) * 1rem;
+}
+
+$font-families: (
+  'inter': $font-family-inter,
+  'nohemi': $font-family-nohemi,
+);
+
+@mixin font($size: 14px, $weight: 400, $family: 'inter', $line-height: null) {
+  @if map.has-key($font-families, $family) {
+    font-family: map.get($font-families, $family);
+  } @else {
+    font-family: $family;
+  }
+
+  font-size: to-rem($size);
+  font-style: normal;
+  font-weight: $weight;
+
+  @if $line-height != null {
+    line-height: $line-height;
+  }
+}
+
+@mixin flex-column($gap: 0, $align: null) {
+  display: flex;
+  flex-direction: column;
+
+  @if $gap != 0 {
+    gap: $gap;
+  }
+
+  @if $align != null {
+    align-items: $align;
+  }
+}
