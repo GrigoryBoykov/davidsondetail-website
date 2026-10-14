@@ -26,7 +26,7 @@ export const aboutWhoWeAreSection = {
       parts: [
         { text: 'Davidson Detail', accent: true },
         {
-          text: ' is a professional mobile detailing company proudly serving Franklin, Tennessee, and the surrounding communities. We specialize in restoring, protecting, and maintaining vehicles through premium detailing services designed to deliver lasting results.',
+          text: ' is a professional mobile detailing company proudly serving Franklin, TN, HHI and surrounding communities. We specialize in restoring, protecting, and maintaining vehicles through premium detailing services designed to deliver lasting results.',
         },
       ],
     },

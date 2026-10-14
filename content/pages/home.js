@@ -1,7 +1,7 @@
 import { contacts } from '~/content/shared/contacts.js'
 
 export const heroSection = {
-  badge: 'LOCATED IN FRANKLIN, TN',
+  badge: 'Serving Franklin, TN, Hilton Head & nearby',
   title: 'Premium Mobile Detailing That Comes',
   titleAccent: 'To You',
   buttonText: 'Book Your Detail',

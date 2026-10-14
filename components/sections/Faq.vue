@@ -16,27 +16,72 @@
       </div>
       <div class="faq__accordion">
         <AccordionOnly :items="items" />
-        <div class="faq__map">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d21730.83198214117!2d-86.84811357453812!3d35.93944695609278!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x237085d0906f5129%3A0x4ae7e034f1dcc18a!2sDavidson%20Detail!5e0!3m2!1sen!2sar!4v1785535842798!5m2!1sen!2sar"
-            :title="mapTitle"
-            style="border: 0"
-            allowfullscreen=""
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
-          ></iframe>
-        </div>
+        <div
+          ref="mapEl"
+          class="faq__map"
+          role="region"
+          aria-label="Davidson Detail locations in Franklin and Hilton Head"
+        ></div>
       </div>
     </div>
   </section>
 </template>
 
 <script setup>
+import { onBeforeUnmount, onMounted, ref } from 'vue'
 import UiLiquidGlass from '@/components/ui/UiLiquidGlass.vue'
 import AccordionOnly from '@/components/sections/AccordionOnly.vue'
 import { contacts } from '~/content/shared/contacts.js'
 
-const mapTitle = `Davidson Detail location map — ${contacts.address.label}`
+const locations = [contacts.address, contacts.addressHiltonHead]
+const mapEl = ref(null)
+let map = null
+
+onMounted(async () => {
+  const leaflet = await import('leaflet')
+  await import('leaflet/dist/leaflet.css')
+  const L = leaflet.default ?? leaflet
+  const el = mapEl.value
+  if (!el) return
+
+  const list = el.parentElement?.querySelector('.accordion')
+  if (list && window.matchMedia('(min-width: 1101px)').matches) {
+    el.style.height = `${list.offsetHeight}px`
+  }
+
+  const icon = L.divIcon({
+    className: 'faq-pin-wrap',
+    html: '<span class="faq-pin"></span>',
+    iconSize: [24, 34],
+    iconAnchor: [12, 32],
+    popupAnchor: [0, -28],
+  })
+
+  map = L.map(mapEl.value, {
+    scrollWheelZoom: false,
+  })
+
+  L.tileLayer('https://mt{s}.google.com/vt/lyrs=m&x={x}&y={y}&z={z}', {
+    subdomains: '0123',
+    maxZoom: 20,
+    attribution: '&copy; Google',
+  }).addTo(map)
+
+  const points = locations.map((location) => {
+    const marker = L.marker([location.lat, location.lng], { icon }).addTo(map)
+    marker.bindPopup(
+      `<a href="${location.href}" target="_blank" rel="noopener noreferrer">${location.label}</a>`,
+    )
+    return [location.lat, location.lng]
+  })
+
+  map.fitBounds(points, { padding: [40, 40] })
+})
+
+onBeforeUnmount(() => {
+  map?.remove()
+  map = null
+})
 
 defineProps({
   title: {
@@ -89,15 +134,29 @@ defineProps({
   }
 
   &__map {
-    padding-bottom: 40px;
+    z-index: 0;
+    align-self: stretch;
+    min-height: 320px;
+    margin-bottom: 40px;
     max-width: 640px;
     width: 100%;
+  }
 
-    iframe {
-      width: 100%;
-      height: 100%;
-      min-height: 320px;
-    }
+  :deep(.faq-pin-wrap) {
+    background: none;
+    border: none;
+  }
+
+  :deep(.faq-pin) {
+    display: block;
+    width: 18px;
+    height: 18px;
+    margin: 8px auto 0;
+    background: #ea4335;
+    border: 2px solid #fff;
+    border-radius: 50% 50% 50% 0;
+    box-shadow: 0 1px 3px rgb(0 0 0 / 40%);
+    transform: rotate(-45deg);
   }
 }
 
@@ -128,13 +187,9 @@ defineProps({
 
     &__map {
       max-width: none;
-      padding-bottom: 0;
-
-      iframe {
-        min-height: 280px;
-        aspect-ratio: 16 / 10;
-        height: auto;
-      }
+      min-height: 280px;
+      aspect-ratio: 16 / 10;
+      margin-bottom: 0;
     }
   }
 }

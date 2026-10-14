@@ -32,6 +32,12 @@ export const footerContactSection = {
       label: contacts.address.label,
       external: true,
     },
+    {
+      icon: 'pin',
+      href: contacts.addressHiltonHead.href,
+      label: contacts.addressHiltonHead.label,
+      external: true,
+    },
   ],
 }
 
