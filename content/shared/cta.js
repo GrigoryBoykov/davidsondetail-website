@@ -2,8 +2,8 @@ import ArrowRight from '@/assets/img/home/services/arrow-right.svg?component'
 
 export const ctas = {
   bookDetail: {
-    text: 'BOOK YOUR DETAIL',
-    to: '/contact',
+    text: 'BOOK ONLINE',
+    to: '/book',
     variant: 'primary',
   },
   exploreDetail: {

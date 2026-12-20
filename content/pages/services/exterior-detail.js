@@ -19,7 +19,7 @@ export default {
   seo: {
     title: 'Exterior Detail | Davidson Detail',
     description:
-      "Restore your vehicle's shine and protect its finish with professional exterior detailing in Franklin, TN.",
+      "Restore your vehicle's shine and protect its finish with professional exterior detailing in Hilton Head Island, SC.",
   },
   hero: {
     badge: 'PREMIUM MOBILE DETAILING',

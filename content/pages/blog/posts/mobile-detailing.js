@@ -17,7 +17,7 @@ export const mobileDetailingPost = {
       type: 'intro',
       paragraphs: [
         'Keeping your vehicle clean is important, but not all cleaning services provide the same level of care. While traditional car washes can quickly remove surface dirt, they often cannot deliver the detailed attention and protection your vehicle needs.',
-        'At Davidson Detail in Franklin, TN, we provide professional mobile detailing services that bring expert vehicle care directly to your location. With personalized service, premium products, and attention to every detail, mobile detailing offers a better solution for drivers who want more than just a quick wash.',
+        'At Davidson Detail in Hilton Head Island, SC, we provide professional mobile detailing services that bring expert vehicle care directly to your location. With personalized service, premium products, and attention to every detail, mobile detailing offers a better solution for drivers who want more than just a quick wash.',
         'But why are more drivers choosing mobile detailing over traditional car washes? Let’s explore the difference.',
       ],
       image: {
@@ -126,13 +126,13 @@ export const mobileDetailingPost = {
     },
     {
       type: 'image-text',
-      title: 'Why Choose Davidson Detail in Franklin, TN?',
+      title: 'Why Choose Davidson Detail in Hilton Head Island, SC?',
       image: {
         src: img3,
         alt: 'Davidson Detail mobile service van',
       },
       paragraphs: [
-        'Davidson Detail provides professional mobile detailing throughout Franklin and surrounding areas. We combine convenience, expertise, and premium vehicle care to deliver results that go beyond a traditional car wash.',
+        'Davidson Detail provides professional mobile detailing throughout Hilton Head Island and surrounding areas. We combine convenience, expertise, and premium vehicle care to deliver results that go beyond a traditional car wash.',
         'Our mobile service allows you to enjoy professional detailing without the hassle of driving somewhere else or spending time waiting. We bring the equipment, experience, and attention to detail directly to you.',
       ],
     },
@@ -145,8 +145,8 @@ export const mobileDetailingPost = {
       ],
       lead: 'Book your mobile detailing service today and experience the convenience of professional care at your location.',
       button: {
-        text: 'Book Your Detail today',
-        to: '/contact',
+        text: 'Book Online',
+        to: '/book',
         variant: 'primary',
       },
     },

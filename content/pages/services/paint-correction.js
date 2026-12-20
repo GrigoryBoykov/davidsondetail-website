@@ -21,7 +21,7 @@ export default {
   seo: {
     title: 'Paint Correction | Davidson Detail',
     description:
-      "Remove swirl marks, light scratches, and oxidation with professional paint correction in Franklin, TN — restore your vehicle's depth, clarity, and shine.",
+      "Remove swirl marks, light scratches, and oxidation with professional paint correction in Hilton Head Island, SC — restore your vehicle's depth, clarity, and shine.",
   },
   hero: {
     badge: 'PREMIUM MOBILE DETAILING',

@@ -1,6 +1,6 @@
 # Davidson Detail — website source
 
-Marketing website for Davidson Detail (Franklin, TN). Built with Nuxt 3 as a static site, with a small PHP endpoint for the contact form.
+Marketing website for Davidson Detail (Hilton Head Island, SC). Built with Nuxt 3 as a static site, with a small PHP endpoint for the contact form.
 
 Production site: https://www.davidsondetail.com
 

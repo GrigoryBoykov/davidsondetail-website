@@ -84,7 +84,7 @@ export const termsPage = {
     {
       title: '10. Governing Law',
       paragraphs: [
-        'These Terms are governed by the laws of the State of Tennessee, without regard to conflict-of-law principles. Any disputes will be resolved in the courts of Williamson County, Tennessee.',
+        'These Terms are governed by the laws of the State of South Carolina, without regard to conflict-of-law principles. Any disputes will be resolved in the courts of Beaufort County, South Carolina.',
       ],
     },
     {

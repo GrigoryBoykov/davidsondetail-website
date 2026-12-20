@@ -3,21 +3,21 @@ import img2 from '@/assets/img/blog/ceramic/image-2.webp?url'
 import img3 from '@/assets/img/blog/ceramic/image-3.webp?url'
 
 export const ceramicCoatingPost = {
-  slug: 'why-ceramic-coating-is-worth-it-for-your-vehicle-in-franklin-tn',
-  breadcrumbTitle: 'Why Ceramic Coating Is the Best Protection for Your Car in Franklin, TN',
+  slug: 'why-ceramic-coating-is-worth-it-for-your-vehicle-in-hilton-head-island-sc',
+  breadcrumbTitle: 'Why Ceramic Coating Is the Best Protection for Your Car Hilton Head Island, SC.',
   seo: {
     title:
-      'Why Ceramic Coating Is the Best Protection for Your Car in Franklin, TN | Davidson Detail Blog',
+      'Why Ceramic Coating Is the Best Protection for Your Car Hilton Head Island, SC. | Davidson Detail Blog',
     description:
       'Discover how professional ceramic coating protects your paint from UV rays, road grime, and harsh weather while delivering long-lasting gloss and making every wash easier.',
   },
   date: 'September 22, 2025',
-  title: 'Why Ceramic Coating Is the Best Protection for Your Car in Franklin, TN',
+  title: 'Why Ceramic Coating Is the Best Protection for Your Car Hilton Head Island, SC.',
   blocks: [
     {
       type: 'intro',
       paragraphs: [
-        'If you’re looking for a way to keep your car looking new for years, you’ve probably heard about ceramic coating. At Davidson Detail in Franklin, TN, we specialize in applying this long-lasting protection to vehicles of all types. But what exactly is ceramic coating, and why is it better than traditional wax or sealants? Let’s break it down.',
+        'If you’re looking for a way to keep your car looking new for years, you’ve probably heard about ceramic coating. At Davidson Detail in Hilton Head Island, SC, we specialize in applying this long-lasting protection to vehicles of all types. But what exactly is ceramic coating, and why is it better than traditional wax or sealants? Let’s break it down.',
       ],
       image: {
         src: img1,
@@ -32,16 +32,16 @@ export const ceramicCoatingPost = {
     },
     {
       type: 'list',
-      title: 'Benefits of Ceramic Coating for Franklin Drivers',
+      title: 'Benefits of Ceramic Coating for Hilton Head Island Drivers',
       listStyle: 'bullet',
       items: [
         {
           title: 'Unmatched Paint Protection',
-          text: 'Ceramic coating shields your paint from Tennessee’s harsh sun, acid rain, road salt, bird droppings, and other contaminants.',
+          text: 'Ceramic coating shields your paint from South Carolina’s harsh sun, acid rain, road salt, bird droppings, and other contaminants.',
         },
         {
           title: 'Superior Gloss & Shine',
-          text: 'It enhances depth and clarity, giving your car a permanent “wet look” that makes heads turn in Franklin traffic.',
+          text: 'It enhances depth and clarity, giving your car a permanent “wet look” that makes heads turn in Hilton Head Island traffic.',
         },
         {
           title: 'Easier Maintenance',
@@ -81,7 +81,7 @@ export const ceramicCoatingPost = {
     },
     {
       type: 'image-text',
-      title: 'Why Choose Davidson Detail in Franklin, TN?',
+      title: 'Why Choose Davidson Detail in Hilton Head Island, SC?',
       image: {
         src: img3,
         alt: 'Davidson Detail mobile service van',
@@ -94,12 +94,12 @@ export const ceramicCoatingPost = {
       type: 'cta',
       title: 'Protect Your Investment Today',
       paragraphs: [
-        'Ceramic coating isn’t just about looks — it’s about preserving your vehicle’s value and protecting your investment. Whether you’re driving through Franklin, Brentwood, or Nashville, Davidson Detail has you covered.',
+        'Ceramic coating isn’t just about looks — it’s about preserving your vehicle’s value and protecting your investment. Whether you’re driving through Hilton Head Island or the surrounding communities, Davidson Detail has you covered.',
       ],
       lead: 'Book your ceramic coating appointment today and experience the difference long-lasting protection can make.',
       button: {
-        text: 'Book Your Detail today',
-        to: '/contact',
+        text: 'Book Online',
+        to: '/book',
         variant: 'primary',
       },
     },

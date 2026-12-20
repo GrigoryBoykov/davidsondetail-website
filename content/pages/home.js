@@ -1,10 +1,10 @@
 import { contacts } from '~/content/shared/contacts.js'
 
 export const heroSection = {
-  badge: 'Serving Franklin, TN, Hilton Head & nearby',
+  badge: 'SERVING HILTON HEAD ISLAND, SC',
   title: 'Premium Mobile Detailing That Comes',
   titleAccent: 'To You',
-  buttonText: 'Book Your Detail',
+  buttonText: 'Book Online',
   reviewsRating: '5.0',
   description:
     'Restore, protect, and maintain your vehicle with professional mobile detailing services delivered directly to your home or workplace',
@@ -123,8 +123,8 @@ export const resultsSection = {
   slogan:
     'Every transformation reflects our commitment to quality, precision, and attention to detail',
   cta: {
-    text: 'Book Your Detail',
-    to: '/contact',
+    text: 'Book Online',
+    to: '/book',
     variant: 'primary',
   },
   slides: [
@@ -198,7 +198,7 @@ export const projectsSection = {
       {
         src: imgLeftTop,
         full: imgLeftTopFull,
-        alt: 'White BMW SUV after a mobile detail on a Franklin driveway',
+        alt: 'White BMW SUV after a mobile detail on a Hilton Head Island driveway',
       },
       {
         src: imgLeftBottom,
@@ -319,7 +319,7 @@ export const faqSection = {
   titleAccent: 'Everything',
   title: 'You Need To Know',
   slogan:
-    'Servicing Franklin and the greater Nashville Area. Click on the map to read the experiences of previous clients.',
+    'Servicing Hilton Head Island and surrounding communities. Click on the map to read the experiences of previous clients.',
   items: [
     {
       question: 'How long does a detailing appointment take?',
@@ -335,7 +335,7 @@ export const faqSection = {
     {
       question: 'What areas do you service?',
       answer:
-        'We cover Franklin and the surrounding Nashville area. If you are outside that radius, reach out — we often make exceptions.',
+        'We cover Hilton Head Island and surrounding communities. If you are outside that radius, reach out — we often make exceptions.',
     },
     {
       question: 'How often should I have my vehicle detailed?',
@@ -362,8 +362,8 @@ export const getStartedSection = {
   description:
     "Whether you're preparing for a special occasion, protecting your investment, or simply keeping your vehicle looking its best, we're here to help",
   primaryCta: {
-    text: 'Book Your Detail',
-    to: '/contact',
+    text: 'Book Online',
+    to: '/book',
   },
   secondaryCta: {
     text: 'Call now',

@@ -23,7 +23,7 @@ export default {
   seo: {
     title: 'Complete Detail | Davidson Detail',
     description:
-      'Our most comprehensive mobile detailing package in Franklin, TN — full interior and exterior restoration with showroom-quality results.',
+      'Our most comprehensive mobile detailing package in Hilton Head Island, SC — full interior and exterior restoration with showroom-quality results.',
   },
   hero: {
     badge: 'PREMIUM MOBILE DETAILING',

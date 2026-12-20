@@ -21,7 +21,7 @@ export default {
   seo: {
     title: 'Ceramic Coating | Davidson Detail',
     description:
-      'Professional ceramic coating in Franklin, TN — long-lasting gloss, hydrophobic protection, and defense against the elements.',
+      'Professional ceramic coating in Hilton Head Island, SC — long-lasting gloss, hydrophobic protection, and defense against the elements.',
   },
   hero: {
     badge: 'PREMIUM MOBILE DETAILING',

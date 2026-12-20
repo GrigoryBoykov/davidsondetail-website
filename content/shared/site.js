@@ -7,7 +7,7 @@ export const SITE_URL = 'https://www.davidsondetail.com'
 export const SITE_LOCALE = 'en_US'
 
 export const SITE_DEFAULT_DESCRIPTION =
-  'Professional mobile detailing delivered to your home or workplace in Franklin and Middle Tennessee. Restore, protect, and maintain your vehicle with showroom-quality results.'
+  'Professional mobile detailing delivered to your home or workplace in Hilton Head Island, SC. Restore, protect, and maintain your vehicle with showroom-quality results.'
 
 export const SITE_DEFAULT_OG_IMAGE = '/og/default.jpg'
 
@@ -31,7 +31,7 @@ export const BLOG_SLUGS = [
   'whats-included-in-a-professional-complete-detail',
   'why-drivers-choose-mobile-detailing-over-car-washes',
   'what-is-paint-correction-and-does-your-vehicle-need-it',
-  'why-ceramic-coating-is-worth-it-for-your-vehicle-in-franklin-tn',
+  'why-ceramic-coating-is-worth-it-for-your-vehicle-in-hilton-head-island-sc',
 ]
 
 export const SITE_ROUTES = [
@@ -39,6 +39,7 @@ export const SITE_ROUTES = [
   { path: '/about', priority: '0.8', changefreq: 'monthly' },
   { path: '/gallery', priority: '0.7', changefreq: 'weekly' },
   { path: '/blog', priority: '0.7', changefreq: 'weekly' },
+  { path: '/book', priority: '0.9', changefreq: 'monthly' },
   { path: '/contact', priority: '0.9', changefreq: 'monthly' },
   { path: '/privacy', priority: '0.3', changefreq: 'yearly' },
   { path: '/terms', priority: '0.3', changefreq: 'yearly' },
@@ -78,16 +79,14 @@ export function getLocalBusinessSchema(siteUrl = SITE_URL) {
     priceRange: '$$',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: '5000 Artessa Cir',
-      addressLocality: 'Franklin',
-      addressRegion: 'TN',
-      postalCode: '37067',
+      streetAddress: '55 Gardner Dr',
+      addressLocality: 'Hilton Head Island',
+      addressRegion: 'SC',
+      postalCode: '29926',
       addressCountry: 'US',
     },
     areaServed: [
-      { '@type': 'City', name: 'Franklin' },
-      { '@type': 'City', name: 'Nashville' },
-      { '@type': 'AdministrativeArea', name: 'Middle Tennessee' },
+      { '@type': 'City', name: 'Hilton Head Island' },
     ],
     sameAs: SITE_SOCIAL_LINKS,
     contactPoint: {
@@ -129,9 +128,7 @@ export function getServiceSchema({ name, description, url, image }, siteUrl = SI
       '@id': `${origin}/#business`,
     },
     areaServed: [
-      { '@type': 'City', name: 'Franklin' },
-      { '@type': 'City', name: 'Nashville' },
-      { '@type': 'AdministrativeArea', name: 'Middle Tennessee' },
+      { '@type': 'City', name: 'Hilton Head Island' },
     ],
   }
 }

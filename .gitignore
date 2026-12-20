@@ -33,3 +33,6 @@ nul.map
 public/api/mail.config.php
 public/api/vendor/
 public/api/composer.lock
+
+# Local release bundles (contain server config)
+release/

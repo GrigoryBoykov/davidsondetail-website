@@ -9,6 +9,6 @@ import LegalPage from '@/components/legal/LegalPage.vue'
 usePageSeo({
   title: 'Terms and Conditions | Davidson Detail',
   description:
-    'Terms and Conditions for Davidson Detail — booking, payment, cancellations, and service policies for mobile auto detailing in Franklin, TN.',
+    'Terms and Conditions for Davidson Detail — booking, payment, cancellations, and service policies for mobile auto detailing in Hilton Head Island, SC.',
 })
 </script>

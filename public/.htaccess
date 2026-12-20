@@ -4,6 +4,8 @@
   RewriteEngine On
   RewriteBase /
 
+  RewriteRule ^blog/why-ceramic-coating-is-worth-it-for-your-vehicle-in-franklin-tn/?$ /blog/why-ceramic-coating-is-worth-it-for-your-vehicle-in-hilton-head-island-sc [R=301,L]
+
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]

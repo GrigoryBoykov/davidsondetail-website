@@ -23,7 +23,7 @@ export default {
   seo: {
     title: 'Express Detail | Davidson Detail',
     description:
-      'Professional mobile Express Detail in Franklin, TN — a clean, polished vehicle without the time or cost of a full detail.',
+      'Professional mobile Express Detail in Hilton Head Island, SC — a clean, polished vehicle without the time or cost of a full detail.',
   },
   hero: {
     badge: 'PREMIUM MOBILE DETAILING',

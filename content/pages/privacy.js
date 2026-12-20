@@ -91,7 +91,7 @@ export const privacyPage = {
         'Ask us to delete your information (subject to any records we’re legally required to keep)',
         'Opt out of marketing emails or texts at any time',
       ],
-      note: 'To make any of these requests, contact us using the information in Section 9. Note: Tennessee’s state privacy law (the Tennessee Information Protection Act) generally applies only to larger businesses, so it likely doesn’t legally apply to Davidson Detail. We honor the requests above as a matter of good practice regardless.',
+      note: 'To make any of these requests, contact us using the information in Section 9. Note: South Carolina does not currently have a comprehensive state consumer privacy law that generally grants residents the rights described above. However, certain privacy and data protection laws may apply depending on the business and the type of data involved. We honor the requests above as a matter of good practice regardless.',
     },
     {
       title: '7. Cookies',

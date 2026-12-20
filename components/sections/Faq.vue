@@ -20,7 +20,7 @@
           ref="mapEl"
           class="faq__map"
           role="region"
-          aria-label="Davidson Detail locations in Franklin and Hilton Head"
+          aria-label="Davidson Detail location in Hilton Head Island"
         ></div>
       </div>
     </div>
@@ -33,7 +33,7 @@ import UiLiquidGlass from '@/components/ui/UiLiquidGlass.vue'
 import AccordionOnly from '@/components/sections/AccordionOnly.vue'
 import { contacts } from '~/content/shared/contacts.js'
 
-const locations = [contacts.address, contacts.addressHiltonHead]
+const locations = [contacts.address]
 const mapEl = ref(null)
 let map = null
 
@@ -75,7 +75,7 @@ onMounted(async () => {
     return [location.lat, location.lng]
   })
 
-  map.fitBounds(points, { padding: [40, 40] })
+  map.setView(points[0], 13)
 })
 
 onBeforeUnmount(() => {

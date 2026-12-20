@@ -17,7 +17,7 @@ export const completeDetailPost = {
       type: 'intro',
       paragraphs: [
         'A professional complete detail is designed to give your vehicle a full refresh from the inside out. More than a standard wash or quick cleaning, complete detailing combines thorough cleaning, surface care, and finishing touches to restore your vehicle’s appearance and help protect it from everyday wear.',
-        'At Davidson Detail in Franklin, TN, our complete detailing service is designed for drivers who want comprehensive care for their vehicle. We focus on the areas that matter most — improving cleanliness, enhancing appearance, and maintaining the condition of your vehicle over time.',
+        'At Davidson Detail in Hilton Head Island, SC, our complete detailing service is designed for drivers who want comprehensive care for their vehicle. We focus on the areas that matter most — improving cleanliness, enhancing appearance, and maintaining the condition of your vehicle over time.',
         'But what exactly is included in a professional complete detail? Let’s take a closer look.',
       ],
       image: {
@@ -127,13 +127,13 @@ export const completeDetailPost = {
     },
     {
       type: 'image-text',
-      title: 'Why Choose Davidson Detail in Franklin, TN?',
+      title: 'Why Choose Davidson Detail in Hilton Head Island, SC?',
       image: {
         src: img3,
         alt: 'Davidson Detail mobile service van',
       },
       paragraphs: [
-        'Davidson Detail provides professional mobile detailing services throughout Franklin and the surrounding areas. We bring expert vehicle care directly to your location, combining convenience with the quality and attention to detail of a premium detailing service.',
+        'Davidson Detail provides professional mobile detailing services throughout Hilton Head Island and the surrounding areas. We bring expert vehicle care directly to your location, combining convenience with the quality and attention to detail of a premium detailing service.',
         'Our team uses professional equipment, high-quality products, and proven techniques to help your vehicle look its best while protecting its condition for the future.',
       ],
     },
@@ -146,8 +146,8 @@ export const completeDetailPost = {
       ],
       lead: 'Book your complete detailing service today and experience the difference professional care can make.',
       button: {
-        text: 'Book Your Detail today',
-        to: '/contact',
+        text: 'Book Online',
+        to: '/book',
         variant: 'primary',
       },
     },

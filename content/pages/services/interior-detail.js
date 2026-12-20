@@ -19,7 +19,7 @@ export default {
   seo: {
     title: 'Interior Detail | Davidson Detail',
     description:
-      'Restore the comfort, cleanliness, and freshness of your vehicle with professional deep interior detailing in Franklin, TN.',
+      'Restore the comfort, cleanliness, and freshness of your vehicle with professional deep interior detailing in Hilton Head Island, SC.',
   },
   hero: {
     badge: 'PREMIUM MOBILE DETAILING',

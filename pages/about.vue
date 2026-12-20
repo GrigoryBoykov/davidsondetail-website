@@ -63,7 +63,7 @@ import UiSectionReveal from '@/components/ui/SectionReveal.vue'
 usePageSeo({
   title: 'About Us | Davidson Detail',
   description:
-    'Learn about Davidson Detail — premium mobile detailing driven by quality and defined by detail in Franklin, Tennessee.',
+    'Learn about Davidson Detail — premium mobile detailing driven by quality and defined by detail in Hilton Head Island, SC.',
   image: '/og/about.jpg',
 })
 </script>

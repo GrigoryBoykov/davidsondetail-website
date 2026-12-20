@@ -63,7 +63,7 @@ import HomeGetStarted from '@/components/home/GetStarted.vue'
 import UiSectionReveal from '@/components/ui/SectionReveal.vue'
 
 usePageSeo({
-  title: 'Davidson Detail | Premium Mobile Detailing in Franklin, TN',
+  title: 'Davidson Detail | Premium Mobile Detailing in Hilton Head Island, SC',
   description: SITE_DEFAULT_DESCRIPTION,
   image: '/og/default.jpg',
 })

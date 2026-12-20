@@ -2,7 +2,7 @@ import { contacts } from '~/content/shared/contacts.js'
 
 export const footerAbout = {
   logoAlt: 'Davidson Detail',
-  text: 'Davidson Detail provides premium mobile detailing services throughout Franklin and Middle Tennessee, delivering professional vehicle care directly to your home or workplace.',
+  text: 'Davidson Detail provides premium mobile detailing services throughout Hilton Head Island delivering professional vehicle care directly to your home or workplace.',
 }
 
 export const footerQuickLinksSection = {
@@ -30,12 +30,6 @@ export const footerContactSection = {
       icon: 'pin',
       href: contacts.address.href,
       label: contacts.address.label,
-      external: true,
-    },
-    {
-      icon: 'pin',
-      href: contacts.addressHiltonHead.href,
-      label: contacts.addressHiltonHead.label,
       external: true,
     },
   ],

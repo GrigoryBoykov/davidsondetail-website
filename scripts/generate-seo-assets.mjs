@@ -49,7 +49,7 @@ const blogSources = {
   'whats-included-in-a-professional-complete-detail': 'assets/img/blog/02-complete-detail.webp',
   'why-drivers-choose-mobile-detailing-over-car-washes': 'assets/img/blog/03-mobile-detailing.webp',
   'what-is-paint-correction-and-does-your-vehicle-need-it': 'assets/img/blog/04-paint-correction.webp',
-  'why-ceramic-coating-is-worth-it-for-your-vehicle-in-franklin-tn':
+  'why-ceramic-coating-is-worth-it-for-your-vehicle-in-hilton-head-island-sc':
     'assets/img/blog/05-ceramic-coating.webp',
 }
 
@@ -122,15 +122,15 @@ const blogLabels = {
   'whats-included-in-a-professional-complete-detail': 'Complete Detail Guide',
   'why-drivers-choose-mobile-detailing-over-car-washes': 'Mobile vs Car Wash',
   'what-is-paint-correction-and-does-your-vehicle-need-it': 'Paint Correction Explained',
-  'why-ceramic-coating-is-worth-it-for-your-vehicle-in-franklin-tn':
+  'why-ceramic-coating-is-worth-it-for-your-vehicle-in-hilton-head-island-sc':
     'Ceramic Coating Worth It',
 }
 
 const llms = `# Davidson Detail
 
-> Professional mobile auto detailing in Franklin and Middle Tennessee - complete detail, ceramic coating, paint correction, and more delivered to your home or workplace.
+> Professional mobile auto detailing in Hilton Head Island, SC - complete detail, ceramic coating, paint correction, and more delivered to your home or workplace.
 
-Davidson Detail is a mobile detailing business serving Franklin, Nashville, and Middle Tennessee. Use the links below for canonical pages about services, booking, and company information.
+Davidson Detail is a mobile detailing business serving Hilton Head Island, SC and surrounding communities. Use the links below for canonical pages about services, booking, and company information.
 
 ## Pages
 
@@ -151,7 +151,7 @@ ${SERVICE_SLUGS.map(
 
 - [Phone](${origin}/contact): (615) 719-2728
 - [Email](mailto:davidsondetailautomotive@gmail.com): davidsondetailautomotive@gmail.com
-- [Location](https://www.google.com/maps/search/?api=1&query=5000+Artessa+Cir,+Franklin,+TN+37067): 5000 Artessa Cir, Franklin, TN 37067
+- [Location](https://www.google.com/maps/search/?api=1&query=55+Gardner+Dr,+Hilton+Head+Island,+SC+29926): 55 Gardner Dr, Hilton Head Island, SC 29926
 - [Google Reviews](https://share.google/v9PG2fDWEvyPqRrFZ): Customer reviews
 
 ## Optional

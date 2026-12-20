@@ -8,8 +8,8 @@ export const aboutHeroSection = {
   title: 'Driven By Quality. Defined By Detail.',
   reviewsRating: '5.0',
   description:
-    'At Davidson Detail, we believe every vehicle deserves exceptional care. Our team is committed to delivering premium mobile detailing services with unmatched craftsmanship, attention to detail, and customer-first service throughout Franklin, Tennessee.',
-  buttonText: 'Book Your Detail',
+    'Davidson Detail provides premium mobile detailing services throughout Hilton Head Island delivering professional vehicle care directly to your home or workplace.',
+  buttonText: 'Book Online',
   image: heroImage,
   imageAlt: 'Luxury vehicle interior detailed by Davidson Detail',
 }
@@ -18,7 +18,7 @@ export const aboutWhoWeAreSection = {
   badge: 'WHO WE ARE',
   titleAccent: 'Premium Mobile Detailing',
   titleAfter: ' Built Around Excellence',
-  slogan: 'Trusted Mobile Detailing for Franklin and the Surrounding Communities',
+  slogan: 'Trusted Mobile Detailing for Hilton Head Island',
   image: whoWeAreImage,
   imageAlt: 'Davidson Detail mobile detailing van',
   paragraphs: [
@@ -26,7 +26,7 @@ export const aboutWhoWeAreSection = {
       parts: [
         { text: 'Davidson Detail', accent: true },
         {
-          text: ' is a professional mobile detailing company proudly serving Franklin, TN, HHI and surrounding communities. We specialize in restoring, protecting, and maintaining vehicles through premium detailing services designed to deliver lasting results.',
+          text: ' is a professional mobile detailing company proudly serving Hilton Head Island and surrounding communities. We specialize in restoring, protecting, and maintaining vehicles through premium detailing services designed to deliver lasting results.',
         },
       ],
     },

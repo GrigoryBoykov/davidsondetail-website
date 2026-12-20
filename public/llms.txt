@@ -1,8 +1,8 @@
 # Davidson Detail
 
-> Professional mobile auto detailing in Franklin and Middle Tennessee - complete detail, ceramic coating, paint correction, and more delivered to your home or workplace.
+> Professional mobile auto detailing in Hilton Head Island, SC - complete detail, ceramic coating, paint correction, and more delivered to your home or workplace.
 
-Davidson Detail is a mobile detailing business serving Franklin, Nashville, and Middle Tennessee. Use the links below for canonical pages about services, booking, and company information.
+Davidson Detail is a mobile detailing business serving Hilton Head Island, SC and surrounding communities. Use the links below for canonical pages about services, booking, and company information.
 
 ## Pages
 
@@ -25,7 +25,7 @@ Davidson Detail is a mobile detailing business serving Franklin, Nashville, and 
 
 - [Phone](https://www.davidsondetail.com/contact): (615) 719-2728
 - [Email](mailto:davidsondetailautomotive@gmail.com): davidsondetailautomotive@gmail.com
-- [Location](https://www.google.com/maps/search/?api=1&query=5000+Artessa+Cir,+Franklin,+TN+37067): 5000 Artessa Cir, Franklin, TN 37067
+- [Location](https://www.google.com/maps/search/?api=1&query=55+Gardner+Dr,+Hilton+Head+Island,+SC+29926): 55 Gardner Dr, Hilton Head Island, SC 29926
 - [Google Reviews](https://share.google/v9PG2fDWEvyPqRrFZ): Customer reviews
 
 ## Optional
@@ -37,4 +37,4 @@ Davidson Detail is a mobile detailing business serving Franklin, Nashville, and 
 - [Complete Detail Guide](https://www.davidsondetail.com/blog/whats-included-in-a-professional-complete-detail)
 - [Mobile vs Car Wash](https://www.davidsondetail.com/blog/why-drivers-choose-mobile-detailing-over-car-washes)
 - [Paint Correction Explained](https://www.davidsondetail.com/blog/what-is-paint-correction-and-does-your-vehicle-need-it)
-- [Ceramic Coating Worth It](https://www.davidsondetail.com/blog/why-ceramic-coating-is-worth-it-for-your-vehicle-in-franklin-tn)
+- [Ceramic Coating Worth It](https://www.davidsondetail.com/blog/why-ceramic-coating-is-worth-it-for-your-vehicle-in-hilton-head-island-sc)

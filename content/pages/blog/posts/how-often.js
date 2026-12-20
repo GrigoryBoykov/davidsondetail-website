@@ -16,7 +16,7 @@ export const howOftenPost = {
     {
       type: 'intro',
       paragraphs: [
-        'Keeping your vehicle clean is about more than just appearance. Regular professional detailing helps protect your paint, preserve your interior, and maintain your vehicle’s value over time. At Davidson Detail in Franklin, TN, we provide professional mobile detailing services designed to keep your vehicle looking its best while protecting it from everyday wear and environmental damage.',
+        'Keeping your vehicle clean is about more than just appearance. Regular professional detailing helps protect your paint, preserve your interior, and maintain your vehicle’s value over time. At Davidson Detail in Hilton Head Island, SC, we provide professional mobile detailing services designed to keep your vehicle looking its best while protecting it from everyday wear and environmental damage.',
         'But how often should you have your vehicle professionally detailed? The answer depends on your driving habits, lifestyle, and the level of care and protection you want to maintain.',
       ],
       image: {
@@ -84,13 +84,13 @@ export const howOftenPost = {
     },
     {
       type: 'image-text',
-      title: 'Why Choose Davidson Detail in Franklin, TN?',
+      title: 'Why Choose Davidson Detail in Hilton Head Island, SC?',
       image: {
         src: img3,
         alt: 'Davidson Detail mobile service van',
       },
       paragraphs: [
-        'Davidson Detail provides professional mobile detailing services throughout Franklin and the surrounding areas. We bring premium products, professional equipment, and expert attention directly to your location, making it easier to maintain your vehicle without sacrificing quality.',
+        'Davidson Detail provides professional mobile detailing services throughout Hilton Head Island and the surrounding areas. We bring premium products, professional equipment, and expert attention directly to your location, making it easier to maintain your vehicle without sacrificing quality.',
         'Our goal is to deliver reliable, detailed care that protects your investment and keeps your vehicle looking its best year-round.',
       ],
     },
@@ -102,8 +102,8 @@ export const howOftenPost = {
       ],
       lead: 'Schedule your professional detailing service today and give your vehicle the care it deserves.',
       button: {
-        text: 'Book Your Detail today',
-        to: '/contact',
+        text: 'Book Online',
+        to: '/book',
         variant: 'primary',
       },
     },

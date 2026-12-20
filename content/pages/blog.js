@@ -50,9 +50,9 @@ export const blogPosts = [
     imageAlt: 'Paint correction on vehicle',
   },
   {
-    slug: 'why-ceramic-coating-is-worth-it-for-your-vehicle-in-franklin-tn',
+    slug: 'why-ceramic-coating-is-worth-it-for-your-vehicle-in-hilton-head-island-sc',
     date: 'September 22, 2025',
-    title: 'Why Ceramic Coating Is Worth It for Your Vehicle in Franklin, TN',
+    title: 'Why Ceramic Coating Is the Best Protection for Your Car Hilton Head Island, SC.',
     excerpt:
       'Discover how professional ceramic coating protects your paint from UV rays, road grime, and harsh weather while delivering long-lasting gloss and making every wash easier.',
     image: imgCeramic,

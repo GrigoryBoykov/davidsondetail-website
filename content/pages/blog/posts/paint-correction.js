@@ -16,7 +16,7 @@ export const paintCorrectionPost = {
     {
       type: 'intro',
       paragraphs: [
-        'If your vehicle has lost its shine or you’ve noticed swirl marks, light scratches, or dull paint, paint correction may be exactly what it needs. At Davidson Detail in Franklin, TN, we specialize in restoring your vehicle’s finish with professional paint correction services that bring back depth, clarity, and gloss.',
+        'If your vehicle has lost its shine or you’ve noticed swirl marks, light scratches, or dull paint, paint correction may be exactly what it needs. At Davidson Detail in Hilton Head Island, SC, we specialize in restoring your vehicle’s finish with professional paint correction services that bring back depth, clarity, and gloss.',
         'But what is paint correction, and how do you know if your vehicle is a good candidate? Let’s take a closer look.',
       ],
       image: {
@@ -82,13 +82,13 @@ export const paintCorrectionPost = {
     },
     {
       type: 'image-text',
-      title: 'Why Choose Davidson Detail in Franklin, TN?',
+      title: 'Why Choose Davidson Detail in Hilton Head Island, SC?',
       image: {
         src: img3,
         alt: 'Davidson Detail mobile service van',
       },
       paragraphs: [
-        'Davidson Detail provides professional mobile paint correction services throughout Franklin and the surrounding areas. We combine premium products, professional equipment, and meticulous attention to detail to restore your vehicle’s finish while delivering exceptional customer service from start to finish.',
+        'Davidson Detail provides professional mobile paint correction services throughout Hilton Head Island and the surrounding areas. We combine premium products, professional equipment, and meticulous attention to detail to restore your vehicle’s finish while delivering exceptional customer service from start to finish.',
       ],
     },
     {
@@ -99,8 +99,8 @@ export const paintCorrectionPost = {
       ],
       lead: 'Book your paint correction service today and experience the difference professional restoration can make.',
       button: {
-        text: 'Book Your Detail today',
-        to: '/contact',
+        text: 'Book Online',
+        to: '/book',
         variant: 'primary',
       },
     },
